@@ -142,4 +142,3 @@ async function callCallProgram2() {
  callCallProgram2().then(data => {
       console.log('Successfully called increment & read value:');
     });
-

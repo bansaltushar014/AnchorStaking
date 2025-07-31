@@ -8,10 +8,12 @@ skip-lint = false
 [programs.localnet]
 program1 = "Edonruj6zd5TfLuKjmT86KV76nPAogDmXbUiiGLgJHg5"
 program2 = "2LVPU9iD1TnDtm1QPMZfBShR4DczoFfVQMfvno3NnDKw"
+program3 = "54gk5vXfoSMhuyLj5s2hHWYNhf74XuN7g8mMUoqyjKzs"
 
 [programs.devnet]
 program1 = "Edonruj6zd5TfLuKjmT86KV76nPAogDmXbUiiGLgJHg5"
 program2 = "2LVPU9iD1TnDtm1QPMZfBShR4DczoFfVQMfvno3NnDKw"
+program3 = "54gk5vXfoSMhuyLj5s2hHWYNhf74XuN7g8mMUoqyjKzs"
 
 [registry]
 url = "https://api.apr.dev"

@@ -881,6 +881,14 @@ dependencies = [
 ]
 
 [[package]]
+name = "program3"
+version = "0.1.0"
+dependencies = [
+ "anchor-lang",
+ "program2",
+]
+
+[[package]]
 name = "quote"
 version = "1.0.40"
 source = "registry+https://github.com/rust-lang/crates.io-index"
